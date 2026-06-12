@@ -36,10 +36,10 @@ df = pd.read_csv(DATA_DIR / "produccion_leche.csv")
 
 # BLOQUE 5: error intencional de columna.
 # Esta columna no existe con ese nombre. Debes revisar las columnas reales del CSV.
-total = df["litros_producidos"].sum()
+total = df["litros"].sum()
 
 print("Total de leche:", total)
 
 # BLOQUE 6: error intencional de sintaxis.
 # Falta cerrar algo en esta línea. Lee el mensaje SyntaxError y observa la marca ^ en la terminal.
-print("Promedio de leche:", df["litros"].mean()
+print("Promedio de leche:", df["litros"].mean())

@@ -1,0 +1,22 @@
+EVALUACIÓN TÉCNICA DEL ENTORNO
+==================================================
+Entorno: vs code
+Sistema operativo: windows dies
+
+Funcionalidad: 4/5
+Justificación: 4
+
+Compatibilidad: 4/5
+Justificación: funciona bien tenia un problema de python
+
+Costo: 5/5
+Justificación: no
+
+Rendimiento: 3/5
+Justificación: 3
+
+Facilidad de uso: 2/5
+Justificación: 2
+
+RECOMENDACIÓN FINAL
+2
